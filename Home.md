@@ -1,6 +1,7 @@
 ## Welcome to the mapbox-navigation-android wiki!
 
 ### Recent migration guides:
+- [2.0.0 Migration Guide](https://github.com/mapbox/mapbox-navigation-android/wiki/2.0-Navigation-SDK-Migration-Guide)
 - [1.0.0 Migration Guide](https://github.com/mapbox/mapbox-navigation-android/wiki/1.0-Navigation-SDK-Migration-Guide)
 - [0.42.0 Migration Guide](https://github.com/mapbox/mapbox-navigation-android/wiki/0.42.0-Migration-Guide)
 - [0.36.0 Migration Guide](https://github.com/mapbox/mapbox-navigation-android/wiki/0.36.0-Migration-Guide)
